@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Header } from '../components/Header';
+import { HeroSection } from '../components/HeroSection';
+import { PortfolioSection } from '../components/PortfolioSection';
+import { BenefitsSection } from '../components/BenefitsSection';
+import { HowItWorksSection } from '../components/HowItWorksSection';
+import { TestimonialsSection } from '../components/TestimonialsSection';
+import { FaqSection } from '../components/FaqSection';
+import { ClosingAndFooter } from '../components/ClosingAndFooter';
+import { MobileStickyCta } from '../components/MobileStickyCta';
+---
+
+<BaseLayout>
+  <div class="min-h-screen bg-[#101012] text-[#F6F1E8]">
+    <!-- Cabeçalho: hidratado no carregamento para acompanhar a barra de progresso de rolagem -->
+    <Header client:load />
+
+    <main id="conteudo-principal">
+      <!-- Primeira dobra: hidratada no carregamento para paralaxe oposta e entrada imediata -->
+      <HeroSection client:load />
+
+      <!-- Seções abaixo da dobra: hidratadas sob demanda quando entram na área visível -->
+      <PortfolioSection client:visible />
+      <BenefitsSection client:visible />
+      <HowItWorksSection client:visible />
+
+      <!-- Depoimentos: renderizado estaticamente (sem JS) apenas quando houver itens autorizados -->
+      <TestimonialsSection />
+
+      <!-- Acordeão acessível e encerramento -->
+      <FaqSection client:visible />
+    </main>
+
+    <ClosingAndFooter client:visible />
+
+    <!-- CTA fixo discreto no celular: observa o botão principal do Hero via IntersectionObserver -->
+    <MobileStickyCta client:idle />
+  </div>
+</BaseLayout>
