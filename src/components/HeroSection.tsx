@@ -12,7 +12,7 @@ import { MediaImage } from './MediaImage';
 import { WhatsAppButton } from './WhatsAppButton';
 
 interface HeroSectionProps {
-  primaryCtaRef?: React.RefObject<HTMLAnchorElement | null>;
+  primaryCtaRef?: React.RefObject<HTMLAnchorElement>;
 }
 
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
