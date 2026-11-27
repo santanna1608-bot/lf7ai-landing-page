@@ -224,7 +224,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ primaryCtaRef }) => {
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 transition={{ duration: 0.7, delay: 0.24, ease: EASE_OUT_EXPO }}
                 style={enableParallax ? { y: mobileY, x: mobileX } : undefined}
-                className="group relative sm:absolute sm:right-0 sm:bottom-2 mt-4 sm:mt-0 w-[195px] sm:w-[172px] lg:w-[186px] ml-auto rounded-[18px] overflow-hidden bg-[#141418] border border-[#C6A477]/40 hover:border-[#F0DCC0]/60 shadow-[0_24px_50px_rgba(0,0,0,0.75)] transition-colors duration-300 will-change-transform"
+                className="group relative sm:absolute sm:right-0 sm:bottom-2 mt-5 sm:mt-0 w-[210px] sm:w-[172px] lg:w-[186px] mx-auto sm:mx-0 rounded-[18px] overflow-hidden bg-[#141418] border border-[#C6A477]/40 hover:border-[#F0DCC0]/60 shadow-[0_24px_50px_rgba(0,0,0,0.75)] transition-colors duration-300 will-change-transform"
               >
                 <div
                   aria-hidden="true"
@@ -268,7 +268,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ primaryCtaRef }) => {
               initial={prefersReducedMotion ? false : { opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.5, delay: 0.34 }}
-              className="text-xs text-[#9E978D] text-left sm:text-right tracking-[0.01em]"
+              className="text-xs text-[#9E978D] text-center sm:text-right tracking-[0.01em]"
             >
               {heroPreview.caption}
             </motion.p>

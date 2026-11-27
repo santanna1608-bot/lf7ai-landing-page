@@ -13,8 +13,8 @@ export const Header: React.FC = () => {
 
   return (
     <MotionConfig reducedMotion="user">
-      <header className="md:sticky md:top-0 z-40 w-full bg-[#101012]/92 md:backdrop-blur-md border-b border-[#C6A477]/15">
-        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-16 md:h-[72px] flex items-center justify-between gap-6 sm:gap-8">
+      <header className="sticky top-0 z-40 w-full bg-[#101012]/92 backdrop-blur-md border-b border-[#C6A477]/15">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8 h-14 md:h-[72px] flex items-center justify-between gap-6 sm:gap-8">
           {/* Zona 1: Marca tipográfica limpa com acabamento dourado escovado */}
           <HeaderWordmark />
 
@@ -48,11 +48,11 @@ export const Header: React.FC = () => {
           </div>
         </div>
 
-        {/* Linha fina dourada de progresso de leitura no desktop */}
+        {/* Linha fina dourada de progresso de leitura em todas as telas */}
         <motion.div
           aria-hidden="true"
           style={{ scaleX: smoothProgress }}
-          className="hidden md:block absolute bottom-0 left-0 right-0 h-[1.5px] origin-left bg-gradient-to-r from-[#A67F4E] via-[#F0DCC0] to-[#C6A477] will-change-transform"
+          className="absolute bottom-0 left-0 right-0 h-[1.5px] origin-left bg-gradient-to-r from-[#A67F4E] via-[#F0DCC0] to-[#C6A477] will-change-transform"
         />
       </header>
     </MotionConfig>

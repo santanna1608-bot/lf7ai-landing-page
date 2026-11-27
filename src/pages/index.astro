@@ -13,8 +13,10 @@ import { MobileStickyCta } from '../components/MobileStickyCta';
 
 <BaseLayout>
   <div class="min-h-screen bg-[#101012] text-[#F6F1E8]">
-    <!-- Cabeçalho: hidratado no carregamento para acompanhar a barra de progresso de rolagem -->
-    <Header client:load />
+    <!-- Cabeçalho fixo no topo em mobile, tablet e desktop -->
+    <div class="sticky top-0 z-40">
+      <Header client:load />
+    </div>
 
     <main id="conteudo-principal">
       <!-- Primeira dobra: hidratada no carregamento para paralaxe oposta e entrada imediata -->

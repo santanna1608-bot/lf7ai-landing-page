@@ -46,13 +46,10 @@ export const FaqSection: React.FC = () => {
                 className="mt-7 w-24 hairline-gold-left origin-left"
               />
 
-              {/* Bloco discreto de atendimento direto no WhatsApp */}
-              <div className="mt-8 p-6 rounded-lg bg-[#151519] border border-[#C6A477]/18">
-                <p className="font-display text-base font-semibold text-[#F6F1E8] leading-snug">
+              {/* Atendimento direto enxuto, sem caixa pesada e com link em linha única */}
+              <div className="mt-7">
+                <p className="text-sm font-medium text-[#F6F1E8]">
                   {faq.directContactTitle}
-                </p>
-                <p className="mt-2 text-sm leading-[1.65] text-[#B9B2A7]">
-                  {faq.directContactText}
                 </p>
 
                 <a
@@ -60,16 +57,19 @@ export const FaqSection: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`Tirar dúvida no WhatsApp com ${contact.personName}`}
-                  className="group mt-5 inline-flex items-center gap-2.5 text-sm font-medium text-[#F6F1E8] hover:text-[#F0DCC0] transition-colors duration-150"
+                  className="group mt-2.5 inline-flex items-center gap-2 text-sm font-medium text-[#D0C9BE] hover:text-[#F6F1E8] transition-colors duration-150 whitespace-nowrap"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-[#25D366] shrink-0" />
-                  <span>Falar com {contact.personName}</span>
-                  <span className="text-[#9E978D] tabular-nums">
-                    · {contact.whatsappDisplay}
+                  <span>Falar no WhatsApp</span>
+                  <span aria-hidden="true" className="text-[#C6A477]/50">
+                    ·
+                  </span>
+                  <span className="text-[#D7B98E] group-hover:text-[#F0DCC0] tabular-nums transition-colors duration-150">
+                    {contact.whatsappDisplay}
                   </span>
                   <ArrowUpRight
                     aria-hidden="true"
-                    className="w-4 h-4 text-[#C6A477] shrink-0 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    className="w-3.5 h-3.5 text-[#C6A477] shrink-0 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   />
                 </a>
               </div>
