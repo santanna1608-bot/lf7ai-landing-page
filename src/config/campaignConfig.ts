@@ -140,12 +140,16 @@ export interface CampaignConfig {
   faq: {
     heading: string;
     subtitle: string;
+    directContactTitle: string;
+    directContactText: string;
     items: FaqItem[];
   };
   closing: {
     heading: string;
     text: string;
     signature: string;
+    portraitSrc: string;
+    portraitAlt: string;
   };
 }
 
@@ -337,6 +341,9 @@ export const campaignConfig: CampaignConfig = {
     heading: 'Dúvidas frequentes',
     subtitle:
       'Pontos essenciais sobre a oferta. Para qualquer detalhe específico do seu negócio, fale diretamente com Luiz Fernando pelo WhatsApp.',
+    directContactTitle: 'Ficou com alguma dúvida específica?',
+    directContactText:
+      'Envie uma mensagem rápida para confirmar o escopo, o prazo ou qualquer detalhe do seu segmento.',
     items: [
       {
         id: 'o-que-esta-incluido',
@@ -380,6 +387,9 @@ export const campaignConfig: CampaignConfig = {
     heading: 'Vamos conversar sobre o site da sua empresa?',
     text: 'Me diga o nome do seu negócio e o que você quer apresentar aos seus clientes. Eu explico o que está incluído e como começar.',
     signature: 'Luiz Fernando Santana · LF7AI',
+    portraitSrc: '/images/luiz-fernando-lf7ai.png',
+    portraitAlt:
+      'Luiz Fernando Santana ao lado da marca LF7AI — Sites inteligentes para grandes histórias, Parceiro oficial da Wix',
   },
 };
 
