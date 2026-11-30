@@ -387,9 +387,9 @@ export const campaignConfig: CampaignConfig = {
     heading: 'Vamos conversar sobre o site da sua empresa?',
     text: 'Me diga o nome do seu negócio e o que você quer apresentar aos seus clientes. Eu explico o que está incluído e como começar.',
     signature: 'Luiz Fernando Santana · LF7AI',
-    portraitSrc: '/images/luiz-fernando-lf7ai.png',
+    portraitSrc: '/images/closing-atelie-terra.png',
     portraitAlt:
-      'Luiz Fernando Santana ao lado da marca LF7AI — Sites inteligentes para grandes histórias, Parceiro oficial da Wix',
+      'Apresentação responsiva do site Ateliê Terra exibido em notebook e celular com botão de contato no WhatsApp',
   },
 };
 
